@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Cursos/insta/src/insta/Main.java</file>
+            <file>file:/C:/Cursos/insta/src/insta/gestor/GestorStickers.java</file>
+            <file>file:/C:/Cursos/insta/src/insta/storage/DatosPorDefecto.java</file>
+            <file>file:/C:/Cursos/insta/src/insta/network/ServidorCentral.java</file>
+            <file>file:/C:/Cursos/insta/src/insta/storage/AppPaths.java</file>
+            <file>file:/C:/Cursos/insta/src/insta/storage/FileUtils.java</file>
+            <file>file:/C:/Cursos/insta/src/insta/ui/RegisterPanel.java</file>
+            <file>file:/C:/Cursos/insta/src/insta/network/ClienteMensajeria.java</file>
+            <file>file:/C:/Cursos/insta/src/insta/model/Usuario.java</file>
+            <file>file:/C:/Cursos/insta/src/insta/model/TipoMensaje.java</file>
+            <file>file:/C:/Cursos/insta/src/insta/model/TipoCuenta.java</file>
+            <file>file:/C:/Cursos/insta/src/insta/model/Sticker.java</file>
+            <file>file:/C:/Cursos/insta/src/insta/model/Publicacion.java</file>
+            <file>file:/C:/Cursos/insta/src/insta/ui/SidebarPanel.java</file>
+            <file>file:/C:/Cursos/insta/src/insta/model/ContenidoBase.java</file>
+            <file>file:/C:/Cursos/insta/src/insta/gestor/GestorFollowers.java</file>
+            <file>file:/C:/Cursos/insta/src/insta/gestor/GestorInbox.java</file>
+            <file>file:/C:/Cursos/insta/src/insta/model/Publicable.java</file>
+            <file>file:/C:/Cursos/insta/src/insta/model/Comentario.java</file>
+            <file>file:/C:/Cursos/insta/src/insta/model/NodoPublicacion.java</file>
+            <file>file:/C:/Cursos/insta/src/insta/model/ListaEnlazadaPublicaciones.java</file>
+            <file>file:/C:/Cursos/insta/src/insta/gestor/GestorPublicaciones.java</file>
+            <file>file:/C:/Cursos/insta/src/insta/model/Persona.java</file>
+        </group>
+    </open-files>
+</project-private>
